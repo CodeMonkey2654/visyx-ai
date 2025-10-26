@@ -1,0 +1,24 @@
+[project]
+name = "visyx-backend"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi[standard]>=0.120.0",
+    "ipykernel>=7.0.1",
+    "livekit>=1.0.17",
+    "livekit-agents>=1.2.15",
+    "livekit-api>=1.0.7",
+    "livekit-protocol>=1.0.8",
+    "notebook>=7.4.7",
+    "numpy>=2.3.4",
+    "onnx>=1.19.1",
+    "onnxruntime>=1.23.2",
+    "onnxslim>=0.1.72",
+    "opencv-python>=4.11.0.86",
+    "pandas>=2.3.3",
+    "python-dotenv>=1.1.1",
+    "ultralytics>=8.3.221",
+    "uvicorn>=0.38.0",
+]
